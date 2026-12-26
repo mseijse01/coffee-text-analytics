@@ -323,7 +323,7 @@ Create this file at the project root (same level as `Dockerfile.training`):
 
 ```dockerfile
 # Coffee Text Analytics — FastAPI serving container
-FROM python:3.9-slim
+FROM python:3.11-slim
 
 LABEL maintainer="Marcelo Seijas <marcelo.seijas@erasmusuniversity.nl>"
 LABEL description="Coffee Analytics: FastAPI model serving"

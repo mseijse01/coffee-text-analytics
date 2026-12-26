@@ -121,7 +121,7 @@ data/raw/coffee_clean.csv
 ## Development Setup
 
 ### Prerequisites
-- Python 3.9+
+- Python 3.11
 - 8GB+ RAM (for BERT embeddings)
 - GPU optional (CUDA for faster processing)
 

@@ -190,8 +190,8 @@ There are two paths to generate model artifacts — they serve different purpose
 - Use these when you need artifacts quickly and don't need thesis-comparable metrics
 
 ### CI Pipeline Behavior
-- **Main CI job** (`test`, Python 3.10 + 3.11): runs `tests/test_data_processing.py` plus the quick suite (`test_mnir.py`, `test_mnir_focused_unit.py`, `test_cache_focused_unit.py`). Coverage floor: 10% (this subset measures ~12%).
-- **Integration tests**: run only on push to `main`, not on PRs.
+- **Main CI job** (`test`, Python 3.11, installs `requirements-lock.txt`): runs `tests/test_data_processing.py` plus the quick suite (`test_mnir.py`, `test_mnir_focused_unit.py`, `test_cache_focused_unit.py`). Coverage floor: 10% (this subset measures ~12%).
+- **Integration tests**: run only on push to `main`, not on PRs. The two steps that need `data/raw/coffee_clean.csv` are skipped, because the dataset is not in the repo.
 - **mypy**: checks only the 5 core files listed above.
 
 ### Test Markers
